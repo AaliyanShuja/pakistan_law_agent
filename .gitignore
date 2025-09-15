@@ -1,0 +1,46 @@
+# ==================== #
+# DATABASE & ENV FILES #
+# ==================== #
+law_db/
+*.db
+*.sqlite
+*.sqlite3
+.env
+.env.*
+!.env.example
+
+# ==================== #
+# VIRTUAL ENVIRONMENTS #
+# ==================== #
+.venv/
+venv/
+env/
+
+# ==================== #
+# PYTHON FILES         #
+# ==================== #
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.python-version
+
+# ==================== #
+# STREAMLIT            #
+# ==================== #
+.streamlit/
+
+# ==================== #
+# IDE & OS FILES       #
+# ==================== #
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ==================== #
+# LARGE FILES          #
+# ==================== #
+*.zip
+*.rar
+*.7z
